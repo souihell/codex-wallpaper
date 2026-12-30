@@ -1,0 +1,20 @@
+{
+  "size": 16,
+  "opacity": 25,
+  "hover": 100,
+  "drag": false,
+  "remember": true,
+  "autoHide": true,
+  "enabled": true,
+  "tray": false,
+  "shape": "star",
+  "tone": "auto",
+  "actions": {
+    "left": "open",
+    "right": "menu",
+    "middle": "freeze",
+    "double": "theme",
+    "up": "none",
+    "down": "none"
+  }
+}

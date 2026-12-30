@@ -1,0 +1,6 @@
+﻿群星龙王 · 壁纸工作台 | 单守护版
+本机文件备份，非独立安装包。包含当前设置、悬浮入口位置、源码、组件及昼夜原片。
+原安装目录为 %LOCALAPPDATA%\AstraCodexGlass。恢复前请先退出 Codex 和壁纸守护并备份当前目录，避免覆盖新设置。
+本机启动命令为 powershell.exe -NoProfile -STA -File ".\astra_pipe_host.ps1" -OuterWatch -ShowStudio（在恢复后的目录内运行）。
+依赖 Windows 桌面版 Codex、WebView2 Runtime 和 Node.js。studio\paths.json 记录本机路径。视频封装使用 FFmpeg，场景提取使用本机 Wallpaper Prism 模块。
+不含上述外部程序、创意工坊库、系统自启动项、WebView 缓存、运行日志或历史备份。
